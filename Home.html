@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pariwisata Kota Tomohon </title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f8fff8;
+  color: #2d2d2d;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav h1 {
+  color: #1e8e3e;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background: #1e8e3e;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero h2 {
+  font-size: 40px;
+}
+
+.hero p {
+  margin: 15px 0;
+}
+
+.btn {
+  background: #1e8e3e;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #c62828;
+}
+
+/* SEARCH */
+.search-box {
+  margin: -40px auto 30px;
+  background: white;
+  padding: 20px;
+  width: 80%;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  display: flex;
+  gap: 10px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 15px;
+  border: 1px solid #ccc;
+}
+
+.search-box button {
+  background: #1e8e3e;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 15px;
+}
+
+/* SECTION */
+.section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.section h3 {
+  color: #1e8e3e;
+  margin-bottom: 20px;
+}
+
+/* CARD */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.card h4 {
+  margin: 10px 0;
+}
+
+/* FOOTER */
+footer {
+  background: #1e8e3e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 28px;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+}
+</style>
+
+</head>
+<div>
+<body>
+      <img src=https://tomohon.go.id/wp-content/uploads/2017/03/logotomohon-828x800.png width="90" height="70">
+      </body>
+      </div>
+<nav>
+  <h1>Tomohon Flower city</h1>
+  <ul>
+    <li><a href="Home.html">Home</a></li>
+    <li><a href="Wisata.html">Wisata</a></li>
+    <li><a href="Kuliner.html">Kuliner</a></li>
+    <li><a href="Budaya.html">Budaya</a></li>
+    <li><a href="#">Kontak</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div>
+    <h2>Jelajahi Kota Tomohon</h2>
+    <p>Surga wisata alam, budaya, dan kuliner khas Kota tomohon</p>
+    <button class="btn">Jelajahi Sekarang</button>
+  </div>
+</section>
+
+<!-- SEARCH -->
+<div class="search-box">
+  <input type="text" placeholder="Cari wisata (Pantai, Hutan, Budaya...)">
+  <button>Cari</button>
+</div>
+
+<!-- DESTINASI -->
+<section class="section">
+  <h3>Destinasi Populer</h3>
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://pix7.agoda.net/hotelImages/729477/0/50b1839189cc4bf0626b507406d52c91.jpeg?ce=0&s=1024x">
+      <h4>Gardenia Country Inn</h4>
+      <p>Penginapan dengan view yang indah.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://tomohonpos.com/wp-content/uploads/2024/12/DSCN5730-e1519128091609-750x450-1.jpg">
+      <h4>Menara alfa Omega</h4>
+      <p>Ikon wisata religius sekaligus persatuan umat beragama.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://ak-d.tripcdn.com/images/0HJ3512000hc9uahm2D38_C_640_320_R5.jpg_.webp">
+      <h4>Sungai Ranowangko</h4>
+      <p>sungai kota dengan pemandangan yang tenang.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- KULINER -->
+<section class="section">
+  <h3>Kuliner Khas Tomohon</h3>
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://ik.imagekit.io/tvlk/blog/2023/08/ikan-cakalang.jpg?tr=q-70,c-at_max,w-1000,h-600">
+      <h4>Cakalang Fufu</h4>
+      <p>Cakalang fufu merupakan makanan khas sulawesi utara yang terbuat dari ikan cakalang dan di bumbui,diasapi dan di jepit menggunakan kerangka bambu.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://ik.imagekit.io/tvlk/blog/2023/08/ayam-khas-manado.jpg?tr=q-70,c-at_max,w-1000,h-600">
+      <h4>Ayam tuturaga</h4>
+      <p>Ayam tuturaga merupakan olahan ayam yang di hidangkan dengan kuah santan.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Pariwisata Kota Tomohon</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Budaya & Event Kota Tomohon</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f6fff7;
+  color: #333;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+nav h1 {
+  color: #1e8e3e;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background: #1e8e3e;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 60vh;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  padding: 30px;
+  color: white;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+
+.hero h2 {
+  font-size: 35px;
+}
+
+/* SECTION */
+.section {
+  padding: 30px 20px;
+}
+
+.section h3 {
+  color: #1e8e3e;
+  margin-bottom: 15px;
+}
+
+/* BUDAYA BOX */
+.budaya {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+/* EVENT CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h4 {
+  color: #1e8e3e;
+}
+
+.tag {
+  background: #c62828;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  display: inline-block;
+  margin-top: 5px;
+}
+
+/* FOOTER */
+footer {
+  background: #1e8e3e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 25px;
+  }
+}
+</style>
+</head>
+
+<body>
+<nav>
+  <h1>Tomohon Flower city</h1>
+  <ul>
+    <li><a href="Home.html">Home</a></li>
+    <li><a href="Wisata.html">Wisata</a></li>
+    <li><a href="Kuliner.html">Kuliner</a></li>
+    <li><a href="Budaya.html">Budaya</a></li>
+    <li><a href="#">Kontak</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h2>Budaya & Event Kota Tomohon</h2>
+</div>
+
+<!-- BUDAYA -->
+<div class="section">
+  <h3>Budaya Lokal</h3>
+
+  <div class="budaya">
+    <p>
+      Kota Tomohon dikenal dengan kekayaan budaya Minahasa yang unik dan beragam.
+      Tradisi masyarakatnya masih sangat kental, mulai dari upacara adat,
+      tarian tradisional, hingga kuliner khas yang menjadi daya tarik wisata.
+      Budaya gotong royong dan keramahan masyarakat menjadi ciri khas utama daerah ini.
+    </p>
+  </div>
+</div>
+
+<!-- EVENT -->
+<div class="section">
+  <h3>Event & Festival</h3>
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+      <div class="card-content">
+        <h4>Tomohon International Flower Festival</h4>
+        <p>Festival bunga terbesar dengan parade kendaraan hias bunga.</p>
+        <span class="tag">Event Besar</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1518600506278-4e8ef466b810">
+      <div class="card-content">
+        <h4>Festival Budaya Minahasa</h4>
+        <p>Menampilkan tarian dan adat istiadat tradisional.</p>
+        <span class="tag">Budaya</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1521334884684-d80222895322">
+      <div class="card-content">
+        <h4>Parade Seni Daerah</h4>
+        <p>Pertunjukan seni dari berbagai daerah di Sulawesi Utara.</p>
+        <span class="tag">Seni</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Pariwisata Nusantara</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detail Wisata - Pantai Ujung Pandaran</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f6fff7;
+  color: #333;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+nav h1 {
+  color: #1e8e3e;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background: #1e8e3e;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 60vh;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  padding: 30px;
+  color: white;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+
+.hero h2 {
+  font-size: 35px;
+}
+
+/* CONTENT */
+.container {
+  padding: 30px 20px;
+}
+
+.desc {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+/* INFO BOX */
+.info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.info-box {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.info-box h4 {
+  color: #1e8e3e;
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 15px;
+  height: 150px;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* BUTTON */
+.btn {
+  display: block;
+  margin: 30px auto;
+  padding: 12px 30px;
+  background: #1e8e3e;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #c62828;
+}
+
+/* FOOTER */
+footer {
+  background: #1e8e3e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 25px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h1>Tomohon Kuliner</h1>
+  <ul>
+    <li><a href="Home.html">Home</a></li>
+    <li><a href="Wisata.html">Wisata</a></li>
+    <li><a href="Kuliner.html">Kuliner</a></li>
+    <li><a href="Budaya.html">Budaya</a></li>
+    <li><a href="#">Kontak</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h2>Pantai Ujung Pandaran</h2>
+</div>
+
+<!-- CONTENT -->
+<div class="container">
+
+  <!-- DESKRIPSI -->
+  <div class="desc">
+    <h3>Deskripsi</h3>
+    <p>
+      Pantai Ujung Pandaran merupakan salah satu destinasi wisata unggulan di Kotawaringin Timur.
+      Pantai ini terkenal dengan pasir putihnya yang luas, ombak yang tenang, serta pemandangan
+      matahari terbenam yang sangat indah. Tempat ini cocok untuk liburan bersama keluarga maupun teman.
+    </p>
+  </div>
+
+  <!-- INFO -->
+  <div class="info">
+    <div class="info-box">
+      <h4>Lokasi</h4>
+      <p>Ujung Pandaran</p>
+    </div>
+
+    <div class="info-box">
+      <h4>Jam Buka</h4>
+      <p>08.00 - 18.00</p>
+    </div>
+
+    <div class="info-box">
+      <h4>Tiket</h4>
+      <p>Rp 10.000</p>
+    </div>
+  </div>
+
+  <!-- GALERI -->
+  <h3>Galeri</h3>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+    <img src="https://images.unsplash.com/photo-1526779259212-756e1f2b2f0f">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+  </div>
+
+  <!-- BUTTON -->
+  <button class="btn">Kunjungi Sekarang</button>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Pariwisata Kotawaringin Timur</p>
+</footer>
+
+</body>
+</html>
